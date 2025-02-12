@@ -7,4 +7,5 @@
 
 
 [Näidis kuidas võib koodi kirjutada!](https://github.com/q1zeka1q/Andmebassid/blob/main/SQL_server_film.sql)
+
 [Tagasi pealehele](https://github.com/q1zeka1q/Andmebassid/wiki)
