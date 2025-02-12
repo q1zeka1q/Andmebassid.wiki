@@ -1,4 +1,4 @@
-# Kuidas teha tabekid SQL SERVER
+# Kuidas teha tabelid SQL SERVER
 
 - Loome andmebaasi ja tabelid — üks tabel filmide jaoks (film) ja teine žanrite jaoks (zanr).
 - Lisame andmeid — sisestame filmi nime, aasta ja eelarve ning määrame iga filmile sobiva žanri.
