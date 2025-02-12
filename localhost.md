@@ -1,3 +1,5 @@
+# Kuidas teha tabelid XAMPP!
+
 1 Loome kaks tabelit – üks filmide jaoks ja teine žanrite jaoks.
 
 - Filmide tabelis on iga filmil unikaalne ID, nimi, ilmumise aasta ja eelarve.
